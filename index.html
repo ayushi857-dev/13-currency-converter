@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Currency Converter</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="card">
+    <h1>💱 Currency Converter</h1>
+    <p class="sub">Live exchange rates, updated when you convert.</p>
+
+    <div class="box">
+      <label for="from">You send</label>
+      <div class="row">
+        <input id="amount" type="number" min="0" value="100" inputmode="decimal" />
+        <select id="from"></select>
+      </div>
+    </div>
+
+    <div class="swap-wrap"><button class="swap" id="swap" title="Swap currencies">⇅</button></div>
+
+    <div class="box">
+      <label>You get</label>
+      <div class="row">
+        <input id="out" type="text" readonly value="—" />
+        <select id="to"></select>
+      </div>
+    </div>
+
+    <div class="result">
+      <div class="rate" id="rate">Fetching rate...</div>
+      <div class="out" id="pretty"></div>
+    </div>
+
+    <button class="btn" id="convert">Convert</button>
+
+    <div class="chips" id="chips">
+      <button class="chip" data-p="USD:INR">USD → INR</button>
+      <button class="chip" data-p="EUR:USD">EUR → USD</button>
+      <button class="chip" data-p="GBP:INR">GBP → INR</button>
+      <button class="chip" data-p="JPY:USD">JPY → USD</button>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
